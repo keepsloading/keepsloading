@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="./assets/wordmark-header-spaced.svg" alt="Keeps Loading; the animated mark subtly combines K and L." width="1100" style="max-width: 100%; height: auto;">
+  <img src="https://raw.githubusercontent.com/keepsloading/keepsloading/main/assets/wordmark-header-spaced.svg" alt="Keeps Loading wordmark. The animated mark combines a K and an L." width="1100" style="max-width: 100%; height: auto;">
 </p>
 
-I'm Sujay, and online I go by Keeps Loading (@keepsloading). I enjoy making playful, interactive projects, especially ones I’d want to use myself. I care about the small design details that make them satisfying to use, like a click wheel, a puzzle rule, or a distinctive shape that gives an interface its own character. I’m still learning both design and programming, but I feel most at home with interface and product design.
+I'm Sujay, and online I go by Keeps Loading (@keepsloading). I like making playful, interactive things, mostly ones I would want to use myself. I care a lot about small design details, like how a click wheel feels, how a puzzle rule reads, or how a shape can give an interface a character of its own. I'm still learning both design and programming, but I feel most at home with interface and product design.
 
-## Featured work
+### Featured work
 
-Fortunately or unfortunately, most of my ideas stay in my head or turn into half-baked prototypes. Anyway, here are the ones I’ve made ready to share.
+Fortunately or unfortunately, most of my ideas stay in my head or turn into half-baked prototypes. Anyway, here are the ones I've made ready to share.
 
 | Project | Description |
 | --- | --- |
 | [Pairwise](https://github.com/keepsloading/Pairwise) | A daily color puzzle where every listed pair has to touch. Made for Reddit, with a separate Poki edition. |
-| [mePod](https://github.com/keepsloading/mePod) | A web music player built around the tactile feel of an iPod-style click wheel. [Try it live](https://play.mepod.workers.dev). |
-| [Trapez](https://github.com/keepsloading/Trapez) | An interface design concept where trapeziums distinguish information from actions, shown through an expense-tracker example. |
-| [Nudgement](https://github.com/keepsloading/Nudgement) | A hackathon-winning browser-extension prototype about noticing patterns in online content. Originally called Boundier; it has had small iterations since the event. |
+| [mePod](https://github.com/keepsloading/mePod) | A web music player built around the feel of an iPod click wheel. [Try it live](https://play.mepod.workers.dev). |
+| [Trapez](https://github.com/keepsloading/Trapez) | An interface design concept that uses trapeziums to separate information from actions, shown through an expense tracker. |
+| [Nudgement](https://github.com/keepsloading/Nudgement) | A browser-extension prototype about noticing patterns in online content, which won a hackathon. It was originally called Boundier and has had small updates since the event. |
