@@ -4,7 +4,7 @@
 
 I'm Sujay, and online I go by Keeps Loading (@keepsloading). I like making playful, interactive things, mostly ones I would want to use myself. I care a lot about small design details, like how a click wheel feels, how a puzzle rule reads, or how a shape can give an interface a character of its own. I'm still learning both design and programming, but I feel most at home with interface and product design.
 
-### Featured work
+## Featured work
 
 Fortunately or unfortunately, most of my ideas stay in my head or turn into half-baked prototypes. Anyway, here are the ones I've made ready to share.
 
