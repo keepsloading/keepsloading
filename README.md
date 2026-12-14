@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/wordmark-header-kl.svg" alt="Keeps Loading" width="1100" style="max-width: 100%; height: auto;">
+  <img src="./assets/wordmark-header-kl.svg" alt="Keeps Loading; the animated mark subtly combines K and L." width="1100" style="max-width: 100%; height: auto;">
 </p>
 
 I'm Sujay, and online I go by Keeps Loading (@keepsloading). I enjoy making playful, interactive projects, especially ones I’d want to use myself. I care about the small design details that make them satisfying to use, like a click wheel, a puzzle rule, or a distinctive shape that gives an interface its own character. I’m still learning both design and programming, but I feel most at home with interface and product design.

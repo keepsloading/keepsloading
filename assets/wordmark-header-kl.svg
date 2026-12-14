@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="210" viewBox="0 0 1100 210" style="max-width: 100%; width: 1100px; height: auto;">
+  <desc>The animated mark subtly combines the K and L.</desc>
   <style>
     .cursor { animation: blink 1s steps(1, end) infinite; }
     @keyframes blink {
