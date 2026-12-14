@@ -10,7 +10,7 @@ Fortunately or unfortunately, most of my ideas stay in my head or turn into half
 
 | Project | Description |
 | --- | --- |
-| [![Pairwise](https://img.shields.io/badge/Pairwise-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keepsloading/Pairwise) | A daily color puzzle where every listed pair has to touch. Made for Reddit, with a separate Poki edition. |
-| [![mePod](https://img.shields.io/badge/mePod-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keepsloading/mePod) | A web music player built around the tactile feel of an iPod-style click wheel. [Try it live](https://play.mepod.workers.dev). |
-| [![Trapez](https://img.shields.io/badge/Trapez-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keepsloading/Trapez) | An interface design concept where trapeziums distinguish information from actions, shown through an expense-tracker example. |
-| [![Nudgement](https://img.shields.io/badge/Nudgement-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keepsloading/Nudgement) | A hackathon-winning browser-extension prototype about noticing patterns in online content. Originally called Boundier; it has had small iterations since the event. |
+| [Pairwise](https://github.com/keepsloading/Pairwise) | A daily color puzzle where every listed pair has to touch. Made for Reddit, with a separate Poki edition. |
+| [mePod](https://github.com/keepsloading/mePod) | A web music player built around the tactile feel of an iPod-style click wheel. [Try it live](https://play.mepod.workers.dev). |
+| [Trapez](https://github.com/keepsloading/Trapez) | An interface design concept where trapeziums distinguish information from actions, shown through an expense-tracker example. |
+| [Nudgement](https://github.com/keepsloading/Nudgement) | A hackathon-winning browser-extension prototype about noticing patterns in online content. Originally called Boundier; it has had small iterations since the event. |
