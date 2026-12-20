@@ -1,57 +1,40 @@
-# Hi, I'm Sujay (Keeps Loading) 👋
+<p align="center">
+  <img src="./assets/loading.gif" alt="Keeps Loading animation" width="180" />
+</p>
 
-Still loading. Always will be.
+<h1 align="center">Keeps Loading</h1>
 
-I build systems that show how digital environments shape thinking.
+<p align="center">
+  <strong>Builder - Explorer - Memory systems person</strong>
+</p>
 
----
-
-## 🧠 Current Work
-
-- **Captanet** — captures activity as structured memory  
-- **Influnet** — maps influence behind behavior  
-
----
-
-## ⚡ Focus
-
-- Influence vs attention economy  
-- Episodic memory systems  
-- Human–AI interaction  
+<p align="center">
+  <a href="https://github.com/keepsloading/Boundier"><img src="https://img.shields.io/badge/Boundier-004aad?style=for-the-badge&logo=github&logoColor=white" alt="Boundier" /></a>
+  <a href="https://github.com/Memact"><img src="https://img.shields.io/badge/Memact-00011B?style=for-the-badge&logo=github&logoColor=white" alt="Memact" /></a>
+  <a href="https://www.memact.com/"><img src="https://img.shields.io/badge/Memact.com-00011B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Memact.com" /></a>
+  <a href="https://discord.gg/WjKDeWuGy5"><img src="https://img.shields.io/badge/Memact_Discord-00011B?style=for-the-badge&logo=discord&logoColor=white" alt="Memact Discord" /></a>
+</p>
 
 ---
 
-## 🧩 Philosophy
+## Ongoing Work
 
-> Don’t tell users what they are.  
-> Show them how they became this way.
+**Memact**<br>
+Memact is a playground where apps personalize around what users choose.
 
----
+Apps bring context, users control memory, and apps personalize better without making people rebuild themselves inside every app.
 
-## 🧠 Belief
+## Previous Work
 
-> English is becoming a programming language.  
-> (thinking → prompting → systems)
+**Boundier**  
+A local-first tool for spotting influence pressure in online content. It analyzes visible language patterns across webpages, social feeds, and video page metadata with deterministic scoring and evidence-linked explanations.
 
----
+**Endlessly**  
+A small Tkinter endless-runner prototype built in the first few minutes of the IIT Bombay GenAI Hackathon, before we risked the rest of our time on Boundier.
 
-## 🚧 Status
+**Memact AutoMod Discord Bot**  
+A moderation and utility bot built for the Memact Discord server.
 
-Exploring a new layer for computing  
-searchable memory + influence mapping
+## Focus
 
----
-
-## 🔗
-
-[![Memact](https://img.shields.io/badge/Memact-00011B?style=for-the-badge&logoColor=white)](https://memact.com)
-
-<img src="https://www.memact.com/favicon.png" height="16" /> <a href="https://memact.com">memact.com</a>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Memact-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/memact)
-
-<img src="https://www.memact.com/favicon.png" height="16" /> <a href="https://github.com/memact">github.com/memact</a>
-
-[![Codex](https://img.shields.io/badge/Codex-black?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/features/copilot)
-
-<img src="https://www.memact.com/favicon.png" height="16" /> <a href="https://github.com/features/copilot">Codex</a>
+Memory systems - Human-computer interaction - Developer tools - Product-shaped software
