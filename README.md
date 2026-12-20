@@ -1,37 +1,16 @@
 <p align="center">
-  <img src="./assets/loading.gif" alt="Keeps Loading animation" width="180" />
+  <img src="https://raw.githubusercontent.com/keepsloading/keepsloading/main/assets/wordmark-header-spaced.svg" alt="Keeps Loading wordmark. The animated mark combines a K and an L." width="1100" style="max-width: 100%; height: auto;">
 </p>
 
-<h1 align="center">Keeps Loading</h1>
+I'm Sujay, and online I go by Keeps Loading (@keepsloading). I like making playful, interactive things, mostly ones I would want to use myself. I care a lot about small design details, like how a click wheel feels, how a puzzle rule reads, or how a shape can give an interface a character of its own. I'm still learning both design and programming, but I feel most at home with interface and product design.
 
-<p align="center">
-  <a href="https://github.com/keepsloading/Boundier"><img src="https://img.shields.io/badge/Boundier-000543?style=for-the-badge&logo=github&logoColor=white" alt=Boundier" /></a>
-  <a href="https://github.com/keepsloading/Cognitive-Firewall"><img src="https://img.shields.io/badge/Cognitive Firewall-181825?style=for-the-badge&logo=github&logoColor=white" alt="Cognitive Firewall" /></a>
-  <a href="https://github.com/Memact"><img src="https://img.shields.io/badge/Memact-00011B?style=for-the-badge&logo=github&logoColor=white" alt="Memact" /></a>
-  <a href="https://www.memact.com/"><img src="https://img.shields.io/badge/Memact.com-00011B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Memact.com" /></a>
-  <a href="https://discord.gg/WjKDeWuGy5"><img src="https://img.shields.io/badge/Memact_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Memact Discord" /></a>
-</p>
+## Featured work
 
----
+Fortunately or unfortunately, most of my ideas stay in my head or turn into half-baked prototypes. Anyway, here are the ones I've made ready to share.
 
-## Ongoing Work
-
-**Memact**  
-A place where you can finally see what apps know about you.
-
-I am building Memact as a user-controlled memory layer for apps. Apps can bring context, but users decide what stays, what changes, and what gets removed.
-
-## Previous Work
-
-**Cognitive Firewall**  
-A local-first tool for spotting influence pressure in online content. It analyzes visible language patterns across webpages, social feeds, and video page metadata with deterministic scoring and evidence-linked explanations.
-
-**Endlessly**  
-A small Tkinter endless-runner prototype built in the first few minutes of the IIT Bombay GenAI Hackathon, before we risked the rest of our time on Cognitive Firewall.
-
-**Memact AutoMod Discord Bot**  
-A moderation and utility bot built for the Memact Discord server.
-
-## 💡 Naming Context
-> [!NOTE]
-> I always liked the name **Boundier** and I named it at the hackathon. However, the name now suits for another project I built (an autonomous Discord bot). This project has been renamed from **Boundier** to **Cognitive Firewall** to make room for it.
+| Project | Description |
+| --- | --- |
+| [Pairwise](https://github.com/keepsloading/Pairwise) | A daily color puzzle where every listed pair has to touch. Made for Reddit, with a separate Poki edition. |
+| [mePod](https://github.com/keepsloading/mePod) | A web music player built around the feel of an iPod click wheel. [Try it live](https://play.mepod.workers.dev). |
+| [Trapez](https://github.com/keepsloading/Trapez) | An interface design concept that uses trapeziums to separate information from actions, shown through an expense tracker. |
+| [Nudgement](https://github.com/keepsloading/Nudgement) | A browser-extension prototype about noticing patterns in online content, which won a hackathon. It was originally called Boundier and has had small updates since the event. |
